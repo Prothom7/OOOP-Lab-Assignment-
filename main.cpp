@@ -11,6 +11,7 @@ class bank_acc
     void deposite(double money)
     {
         balance += money;
+        cout << "master" << endl;
     }
     void withdraw()
     {
