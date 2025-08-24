@@ -11,11 +11,23 @@ class bank_acc
     void deposite(double money)
     {
         balance += money;
+
         cout << "master" << endl;
+
+        cout << "5" << endl;
+
     }
     void withdraw()
     {
 
+    }
+    void calculate_interest(double money)
+    {
+
+    }
+    void transaction_history(int num)
+    {
+        cout << "" << endl;
     }
 };
 
