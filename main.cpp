@@ -16,6 +16,10 @@ class bank_acc
     {
 
     }
+    void calculate_interest(double money)
+    {
+
+    }
 };
 
 int main()
