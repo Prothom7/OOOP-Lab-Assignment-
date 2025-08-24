@@ -11,6 +11,7 @@ class bank_acc
     void deposite(double money)
     {
         balance += money;
+        cout << "5" << endl;
     }
     void withdraw()
     {
@@ -19,6 +20,10 @@ class bank_acc
     void calculate_interest(double money)
     {
 
+    }
+    void transaction_history(int num)
+    {
+        cout << "" << endl;
     }
 };
 
